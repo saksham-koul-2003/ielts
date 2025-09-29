@@ -1,0 +1,3 @@
+Created .gitignore file for flag type node,react.
+There is no gitignore for Node,react
+Available project types can be found by running `gitignore -types` or at https://github.com/github/gitignore
